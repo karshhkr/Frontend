@@ -82,7 +82,8 @@ section .container{
 }
 .video .play{
     height: 100%;
-    width:  ;
+    width:  20px
+    ;
     background-color: rgba(0, 0, 0, 0.5);
 }
 
