@@ -1,0 +1,115 @@
+h1{
+    color:rgb(47, 121, 185);
+    text-align: center;
+    background-color: rgb(247, 205, 205);
+    box-sizing: border-box;
+   
+
+
+}
+html, 
+body {
+    height: 100%;
+    width: 100%;
+}
+
+h1 span{
+    color:rgb(33, 62, 87);
+    text-align: center;
+    background-color: rgb(123, 66, 66);
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    font-size: 30px;
+    font-style: bold;
+    border-radius: 10px;    
+
+}
+h2{
+    color:rgb(33, 62, 87);
+    text-align: center;
+    font-size: 20px;    
+    background-color: rgb(141, 115, 115);
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 200;
+    font-style: bold;
+
+}
+div{
+    color:rgb(33, 62, 87);
+    text-align: center;
+    font-size: 20px;    
+    background-color: rgb(141, 115, 115);
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 200;
+    font-style: bold;
+
+}
+/* this is for the #about element in the HTML which is used to style the "My Skills" heading define the id */
+#about{
+    background-color:rgb(5, 33, 57);
+    text-align: center;
+    font-size: 20px;    
+    background-color: rgb(163, 68, 68);
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 200;
+    font-style: bold;
+
+}
+/* this is for class .a  in the HTML  to define which class is tag isusing */
+.a{
+    background-color:royalblue;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+/* this is for the parent div and its child elements */
+#parent{
+    height: 100%;
+    width: 50%;
+    align-items: center;
+    align-content: center;
+    background-color: rgb(80, 76, 76);
+    margin: 50px;
+    padding: 40px;
+  
+     position: absolute;
+     left: 100px;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#child{
+    height: 50%;
+    width: 50%;
+    background-color: rgb(39, 20, 107);
+    margin: 50px;
+    padding: 40px;
+    z-index: 2;
+    background-image: url('https://images.unsplash.com/photo-1682685790910-1e3f5c7b8d4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80');
+  
+        background-size: cover;
+}
+
+button{
+    align-items: center;
+    margin: 20px;
+    padding-left:10px;
+    padding-right:10px;
+    padding-top:5px;
+     padding-bottom:5px;
+     font-weight: bold;
+
+    background-color: transparent;
+    border-radius: 10px;
+}
+/* hover for button to change background color according to user interaction */
+button:hover{
+    background-color: rgb(46, 84, 117);
+    color: white;
+    cursor: pointer;
+}
