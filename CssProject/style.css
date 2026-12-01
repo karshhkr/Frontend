@@ -45,32 +45,61 @@ nav a{
 }
 
 section{
-    /* height: 100vh;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center; */
+   /* background-color: red */
 }
-sector .container{
-    background-color: red;
+section .container{
+    
     display: flex;
     align-items: flex-start;
-    justify-content: space-between;
+    justify-content: flex-start;
     padding: 60px 100px;
     
 }
 
 .container h1{
-    font-size: 140px;
+    font-size: clamp(55px, 7vw, 120px);
     text-transform: uppercase;
     font-family: poppins, sans-serif;
+    line-height: 300px;
     font-weight: 900;
     color: #000;
+    white-space: nowrap;
+    gap :40px;
 
 }
 .container .video{
+    margin-left: 100px;
     height: 200px;
     width: 500px;
     background-color: black;
-    border-radius: 50px;
+    border-radius: 100px;
+    flex-shrink: 0;
+    background-image: url(https://images.unsplash.com/photo-1795246369071-a9b29a320c25?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+    background-size: cover;
+    background-position: center;
+    padding: 5px;
+   
+}
+.video .play{
+    height: 100%;
+    width:  ;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+section .container2{
+    
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 50px 80px;
+    
+}
+
+.container2 p{
+    font-size: 43px;
+    width: 500px;
+    font-weight: 500;
+    text-transform: uppercase;
+  
+
 }
